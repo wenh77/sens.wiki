@@ -19,7 +19,7 @@
 * Derek Lorenzo Daquel (UG thesis student)
 * Jasmine Young (UG thesis student)
 
-## Alumni (and last known destination)
+## Alumni (and last known destinations)
 * Hong Jia (PostDoc @ The University of Cambridge)
 * Abdelwahed Khamiss (PostDoc @ CSIRO)
 * Dong Ma (PostDoc @ The University of Cambridge)
