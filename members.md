@@ -1,0 +1,38 @@
+## [``Home``](https://github.com/wenh77/sens/wiki/) ``Members``  [``Projects``](https://github.com/wenh77/sens/wiki/projects)   [``Publications``](https://github.com/wenh77/sens/wiki/Publications)   [``Contact``](https://github.com/wenh77/sens/wiki/Contact)
+
+
+***
+## Current Members
+* Wen Hu (Faculty)
+* Qi Lin (Postdoc)
+* Yimeng Feng (Postdoc)
+* Jun Liu (PhD)
+* Yuezhong Wu (PhD)
+* Jiayao Gao (PhD)
+* Isura Nirmal (PhD)
+* Mark Cardamis (PhD)
+* Wei Song (PhD)
+* Yanxiang Wang (PhD)
+* Jiawei Hu (RA)
+* Stephen Comino (UG thesis student)
+* Cheng Jiang (UG thesis student)
+* Derek Lorenzo Daquel (UG thesis student)
+* Jasmine Young (UG thesis student)
+
+## Alumni (and last known destination)
+* Hong Jia (PostDoc @ The University of Cambridge)
+* Abdelwahed Khamiss (PostDoc @ CSIRO)
+* Dong Ma (PostDoc @ The University of Cambridge)
+* Guohao Lan (Assistant Professor  @ TU Delft)
+* Wanli Xue (PostDoc@ CRC CyberSecurity Centre, UNSW )
+* Mehdi Nobakht (PostDoc@UNSW Canberra)
+* Jun Young Kim (Engineer Team Leader @ WBS Tech)
+* Weitao Xu (Assistant Professor @ City University of Hong Kong)
+* Chengwen Luo (Associate Professor @ Shenzhen University)
+* Jin Zhang ( PostDoc @ Shenzhen University)
+* Bo Wei (Senior Lecturer @ Northumbria University)
+* Yiran Shen (Professor @ Shandong University)
+* Kuan Lun (Brian) Huang (SkedGo)
+* Rajib Rana (Associate Professor @ University of South Queensland)
+* Tuan Le Dinh (Vice Rector @ Long An University of Economics and Industry)
+* ...
