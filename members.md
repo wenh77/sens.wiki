@@ -3,7 +3,7 @@
 
 ***
 ## Current Members
-* Wen Hu (Faculty)
+* [Wen Hu](https://github.com/wenh77/Website/wiki) (Faculty)
 * Qi Lin (Postdoc)
 * Yimeng Feng (Postdoc)
 * Jun Liu (PhD)
