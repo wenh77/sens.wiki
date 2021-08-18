@@ -2,4 +2,4 @@
 
 ***
 * [Future Food System CRC](https://github.com/unsw-edu-au/foodSystemCRC/wiki)
-* [ARC Linkage project on Gait analysis] (https://github.com/WWEISONG/PhD-Career)  
+* [ARC Linkage Project on Gait analysis](https://github.com/WWEISONG/PhD-Career)  
