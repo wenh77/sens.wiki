@@ -1,4 +1,4 @@
-## ``Home`` [``Members``](https://github.com/wenh77/sens/wiki/members)  [``Projects``](https://github.com/wenh77/sens/wiki/projects)   [``Publications``](https://github.com/wenh77/sens/wiki/Publications)   [``Contact``](https://github.com/wenh77/sens/wiki/Contact)
+## ``Home`` [``Members``](https://github.com/wenh77/sens/wiki/members)  [``Projects``](https://github.com/wenh77/sens/wiki/projects)   [``Publications``](https://github.com/wenh77/sens/wiki/Publications)  [``Resource``](https://github.com/wenh77/sens/wiki/Resource)  [``Contact``](https://github.com/wenh77/sens/wiki/Contact)
 
 # Secure Embedded Networked Sensing@UNSW
 
