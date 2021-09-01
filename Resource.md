@@ -1,5 +1,5 @@
 ## [``Home``](https://github.com/wenh77/sens/wiki/Contact) [``Members``](https://github.com/wenh77/sens/wiki/members)  [``Projects``](https://github.com/wenh77/sens/wiki/projects)   [``Publications``](https://github.com/wenh77/sens/wiki/Publications)   ``Resource`` [``Contact``](https://github.com/wenh77/sens/wiki/Contact)
-``Resource`` [``How To setup Katana``](https://github.com/wenh77/sens/wiki/Contact)
+
 
 ***
 
@@ -9,3 +9,4 @@
    * Is there anything in your way?
 
    The meeting review and retrospective holds the same spirit of discussing the results and improving next week's work.
+[``How To setup Katana``](https://github.com/wenh77/sens/wiki/Setup-Katana-for-GPU-work)
