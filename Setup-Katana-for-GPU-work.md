@@ -1,3 +1,5 @@
+###[Here is the PDF version](https://github.com/wenh77/sens/blob/main/Setup%20Katana%20for%20GPU%20work.pdf)  of the instructions below. 
+
 1. You need to first apply for a katana account using the link  https://research.unsw.edu.au/katana or email to ITServiceCentre@unsw.edu.au. Supervisor needs to be copied in order to validate your request. 
 2. Once the account is created, You can access the katana cluster. However, if you need to apply for a specific group- for an instance, I have applied to **DBGCSE** group since the group has access to High Performance GPUs, you can contact the katana administrator with this request ( CCing the supervisor ). Please wait till this request to approve
 3. Katana has excellent documentation on how to work with it. Please refer this [link](https://unsw-restech.github.io/index.html). 
