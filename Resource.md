@@ -9,4 +9,9 @@
    * Is there anything in your way?
 
    The meeting review and retrospective holds the same spirit of discussing the results and improving next week's work.
+
+
+
+***
+
 [``How To setup Katana``](https://github.com/wenh77/sens/wiki/Setup-Katana-for-GPU-work)
