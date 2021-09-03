@@ -3,7 +3,7 @@
 2. Turn on the switch, wait for a few seconds. When the cameras **light up**, it means they are ready to work.
 3. Start Motive Software, make sure the license key is plugging in.
 4. If you can see the cameras on Motive, your setting is complete and they are ready to collect the tracking data.
-5. The cameras have already been well-calibrated. If you changing the layout or want to re-calibration. OptiTrack has excellent documentation on how to work with it. Please refer this link: [Camera Calibration](https://v22.wiki.optitrack.com/index.php?title=Quick_Start_Guide:_Getting_Started#Camera_Calibration)
+5. The cameras have already been well-calibrated. If you change the layout or want to re-calibration. OptiTrack has excellent documentation on how to work with it. Please refer this link: [Camera Calibration](https://v22.wiki.optitrack.com/index.php?title=Quick_Start_Guide:_Getting_Started#Camera_Calibration)
 
 **Once you finished the setting, you can start the data collection**
 
@@ -18,3 +18,4 @@
 Here is just a very basic and common scenario on how to use Motive to collect 3D data. There are **more details** on OptiTrack webpage to let you know the functionalities of Motive, please refer this link: [Quick Start Guide: Getting Started](https://v22.wiki.optitrack.com/index.php?title=Quick_Start_Guide:_Getting_Started)
 
 [Demo Video Link](https://youtu.be/J4gHF1PT9ok)
+
