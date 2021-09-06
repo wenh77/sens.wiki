@@ -15,3 +15,8 @@
 ***
 
 * [How To setup Katana (with 2x Tesla V100 GPU)](https://github.com/wenh77/sens/wiki/Setup-Katana-for-GPU-work)
+
+***
+
+* [How To Set up and Use OptiTrack System](https://github.com/wenh77/sens/wiki/Setup-and-Usage-for-OptiTrack-System)
+
