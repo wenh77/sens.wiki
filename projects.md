@@ -3,4 +3,4 @@
 ***
 * [Future Food System CRC](https://github.com/unsw-edu-au/foodSystemCRC/wiki)
 * [ARC Linkage Project on Gait analysis](https://github.com/WWEISONG/PhD-Career)  
-* [Thermal Camera Iphone app](https://github.com/flengman96/ThermalCameraThesis)
+* [ Networked IoT Thermal Camera & Iphone 7 App](https://github.com/flengman96/ThermalCameraThesis)
