@@ -3,6 +3,6 @@
 ***
 * [Future Food System CRC](https://github.com/unsw-edu-au/foodSystemCRC/wiki)
 * [ARC Linkage Project on Gait analysis](https://github.com/WWEISONG/PhD-Career)  
-### Networked IoT Thermal Imaging Camera & Iphone 7 App
-* [Networked IoT Thermal Camera & Iphone 7 App](https://github.com/flengman96/ThermalCameraThesis)
+* [Iphone 7 Application](https://github.com/flengman96/ThermalCameraThesis)
+* [IoT Thermal Camera Server](https://github.com/flengman96/thermalbackend/tree/master)
 * [Thermal Image Super-Resolution](https://github.com/cheng0210/Thermal-Image-SuperRes)
