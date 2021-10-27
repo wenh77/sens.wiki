@@ -16,6 +16,7 @@
 * Cheng Jiang (UG thesis student)
 * Derek Lorenzo Daquel (UG thesis student)
 * Jasmine Young (UG thesis student)
+* Hannah Chen (UG thesis student)
 
 ## Alumni (and last known destinations)
 * Jun Liu (Researcher @ Huawei Shanghai Lab)
