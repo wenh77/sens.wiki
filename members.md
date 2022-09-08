@@ -30,7 +30,7 @@
 * Weitao Xu (Assistant Professor @ City University of Hong Kong)
 * Chengwen Luo (Associate Professor @ Shenzhen University)
 * Jin Zhang ( PostDoc @ Shenzhen University)
-* Bo Wei (Senior Lecturer @ Northumbria University)
+* Bo Wei (Lecturer @ Lancaster University)
 * Yiran Shen (Professor @ Shandong University)
 * Kuan Lun (Brian) Huang (SkedGo)
 * Rajib Rana (Associate Professor @ University of South Queensland)
