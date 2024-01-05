@@ -5,7 +5,7 @@
 ## Current Members
 * [Wen Hu](https://github.com/wenh77/Website/wiki) (Faculty)
 * Zhengguo Shi (Postdoc)
-* Isura Nirmal (PhD)
+* Isura Nirmal (Postdoc)
 * Mark Cardamis (PhD)
 * Yanxiang Wang (PhD)
 * Jiawei Hu (PhD)
