@@ -13,6 +13,7 @@
 * Yongquan Hu (PhD)
 * Cheng Jiang (PhD)
 * Yihe Yan (PhD)
+* Kirtan Pradipkumar Bhatt (PhD)
 * Rui Li (Master by Research)
 
 ## Alumni (and last known destinations)
