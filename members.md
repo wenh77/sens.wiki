@@ -4,19 +4,20 @@
 ***
 ## Current Members
 * [Wen Hu](https://github.com/wenh77/Website/wiki) (Faculty)
-* Isura Nirmal (Postdoc)
-* Mark Cardamis (PhD)
-* Jiawei Hu (PhD)
+* Mark Cardamis (Postdoc)
 * Yanxiang Wang (PhD)
 * Zakia Zaman (PhD)
 * Cheng Jiang (PhD)
 * Yihe Yan (PhD)
 * Kirtan Pradipkumar Bhatt (PhD)
+* Hari Ganesan (PhD)
 * Rui Li (Master by Research)
 * Hao Yu (Master by Research)
 * Feiyue Ma (Master by Research)
 
 ## Alumni (and last known destinations)
+* Isura Nirmal (UNSW)
+* Jiawei Hu 
 * Yongquan Hu (PostDoc @ National University of Singapore)
 * Zhengguo Shi (PostDoc @ Queensland University of Technology)
 * Yuezhong Wu (Associate Professor @ Fuzhou University)
