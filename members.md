@@ -25,7 +25,7 @@
 * Jiayao Gao (PostDoc @ Tongji University)
 * Jun Liu (Researcher @ Huawei Shanghai Lab)
 * Qi Lin (Associate Professor @ Shandong University)
-* Hong Jia (PostDoc @ The University of Cambridge)
+* Hong Jia (Lecturer @ The University of Auckland)
 * Abdelwahed Khamiss (Research Scientist @ CSIRO)
 * Dong Ma (Assistant Professor @ Singapore Management University)
 * Guohao Lan (Assistant Professor  @ TU Delft)
