@@ -5,7 +5,7 @@
 ## Current Members
 * [Wen Hu](https://github.com/wenh77/Website/wiki) (Faculty)
 * Mark Cardamis (Postdoc)
-* Yanxiang Wang (PhD)
+* Yanxiang Wang (Postdoc)
 * Zakia Zaman (PhD)
 * Cheng Jiang (PhD)
 * Yihe Yan (PhD)
@@ -14,6 +14,7 @@
 * Rui Li (Master by Research)
 * Hao Yu (Master by Research)
 * Feiyue Ma (Master by Research)
+* Harry Poulo (Master by Research)
 
 ## Alumni (and last known destinations)
 * Isura Nirmal (UNSW)
