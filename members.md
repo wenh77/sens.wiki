@@ -12,6 +12,8 @@
 * Hao Yu (Master by Research)
 * Feiyue Ma (Master by Research)
 * Harry Poulo (Master by Research)
+* Wenhao Zhang (Visiting PhD, Nanjing University)
+* Hanxiang He (Visiting PhD, Beijing Institute of Technology)
 
 
 ## Alumni (and last known destinations)
