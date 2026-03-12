@@ -9,19 +9,22 @@
 * Yihe Yan (PhD)
 * Kirtan Pradipkumar Bhatt (PhD)
 * Hari Ganesan (PhD)
+* Tianlang Zhang (PhD)
+* Siru Chen (PhD)
 * Hao Yu (Master by Research)
 * Feiyue Ma (Master by Research)
 * Harry Poulo (Master by Research)
+* Gezhang Song (Master by Research)
 * Wenhao Zhang (Visiting PhD, Nanjing University)
 * Hanxiang He (Visiting PhD, Beijing Institute of Technology)
 
 
 ## Alumni (and last known destinations)
 * Yanxiang Wang (Associate Professor @ Shandong University)
+* Jiawei Hu  (Assistant Professor @ Shenzhen University)
 * Zakia Zaman 
 * Rui Li 
 * Isura Nirmal (UNSW)
-* Jiawei Hu 
 * Yongquan Hu (PostDoc @ National University of Singapore)
 * Zhengguo Shi (PostDoc @ Queensland University of Technology)
 * Yuezhong Wu (Associate Professor @ Fuzhou University)
@@ -31,7 +34,7 @@
 * Qi Lin (Associate Professor @ Shandong University)
 * Hong Jia (Lecturer @ The University of Auckland)
 * Abdelwahed Khamiss (Research Scientist @ CSIRO)
-* Dong Ma (Assistant Professor @ Singapore Management University)
+* Dong Ma (Associate Professor @ University of Cambridge)
 * Guohao Lan (Assistant Professor  @ TU Delft)
 * Wanli Xue (Threat Intelligence Researcher @ Sophos )
 * Mehdi Nobakht (PostDoc@UNSW Canberra)
