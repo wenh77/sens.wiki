@@ -15,17 +15,17 @@
 * Feiyue Ma (Master by Research)
 * Harry Poulo (Master by Research)
 * Gezhang Song (Master by Research)
-* Wenhao Zhang (Visiting PhD, Nanjing University)
-* Hanxiang He (Visiting PhD, Beijing Institute of Technology)
 
 
 ## Alumni (and last known destinations)
+* Wenhao Zhang 
+* Hanxiang He 
 * Yanxiang Wang (Associate Professor @ Shandong University)
 * Jiawei Hu  (Assistant Professor @ Shenzhen University)
 * Zakia Zaman 
 * Rui Li 
 * Isura Nirmal (UNSW)
-* Yongquan Hu (PostDoc @ National University of Singapore)
+* Yongquan Hu (Research Scientist @ Bosch China)
 * Zhengguo Shi (PostDoc @ Queensland University of Technology)
 * Yuezhong Wu (Associate Professor @ Fuzhou University)
 * Yimeng Feng (Lecturer @ Macquarie University)
@@ -41,7 +41,7 @@
 * Jun Young Kim (Engineer Team Leader @ WBS Tech)
 * Weitao Xu (Associate Professor @ City University of Hong Kong)
 * Chengwen Luo (Professor @ Shenzhen University)
-* Jin Zhang ( Assistant Professor @ Shenzhen University)
+* Jin Zhang (Assistant Professor @ Shenzhen University)
 * Bo Wei (Senior Lecturer @ Newcastle University, UK)
 * Yiran Shen (Professor @ Shandong University)
 * Kuan Lun (Brian) Huang (SkedGo)
