@@ -5,12 +5,12 @@
 ## Current Members
 * [Wen Hu](https://github.com/wenh77/Website/wiki) (Faculty)
 * Mark Cardamis (Postdoc)
-* Cheng Jiang (PhD)
 * Yihe Yan (PhD)
 * Kirtan Pradipkumar Bhatt (PhD)
 * Hari Ganesan (PhD)
 * Tianlang Zhang (PhD)
 * Siru Chen (PhD)
+* Lai Wei (PhD)
 * Hao Yu (Master by Research)
 * Feiyue Ma (Master by Research)
 * Harry Poulo (Master by Research)
@@ -18,6 +18,7 @@
 
 
 ## Alumni (and last known destinations)
+* Cheng Jiang (Founding Engineer @ Vixia)
 * Wenhao Zhang 
 * Hanxiang He 
 * Yanxiang Wang (Associate Professor @ Shandong University)
